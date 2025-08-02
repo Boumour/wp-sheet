@@ -1,0 +1,65 @@
+/* WooCommerce Google Sheets Sync Frontend Styles */
+
+/* Frontend styles are minimal since this is primarily an admin plugin */
+
+/* Order received page sync status (if you want to show sync status to customers) */
+.wc-sheets-sync-status {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    padding: 15px;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.wc-sheets-sync-status.synced {
+    background: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+}
+
+.wc-sheets-sync-status.pending {
+    background: #fff3cd;
+    border-color: #ffeaa7;
+    color: #856404;
+}
+
+.wc-sheets-sync-status.failed {
+    background: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+.wc-sheets-sync-status .status-icon {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.wc-sheets-sync-status.synced .status-icon {
+    background: #28a745;
+}
+
+.wc-sheets-sync-status.pending .status-icon {
+    background: #ffc107;
+}
+
+.wc-sheets-sync-status.failed .status-icon {
+    background: #dc3545;
+}
+
+/* Hide by default - only show if admin enables frontend display */
+.wc-sheets-sync-status {
+    display: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .wc-sheets-sync-status {
+        padding: 12px;
+        font-size: 13px;
+    }
+}
